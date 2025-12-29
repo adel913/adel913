@@ -76,7 +76,7 @@
 
   <!-- New Badges You Requested -->
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/CQRS-0A66C2?style=for-the-badge&logoColor=white" />
+ <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
   <img src="https://img.shields.io/badge/Agile-0A8AC2?style=for-the-badge&logo=scrumalliance&logoColor=white" />
 </div>
 
