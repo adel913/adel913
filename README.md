@@ -94,7 +94,7 @@
 ### 🌐 Connect With Me
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/ali-amr-61219327a" target="_blank">
+  <a href="[https://www.linkedin.com/in/ali-amr-61219327a](https://www.linkedin.com/in/adel-mohamed-682893279?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" alt="LinkedIn" />
   </a>
 </div>
